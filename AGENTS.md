@@ -3,6 +3,8 @@
 声明式一致性检查器。**验证**被声明的语义契约，**不定义**任何业务格式。
 
 本仓继承 `demisugar-doctor`，原工具历史上从 `demisugar-workspace` 拆分，保持通用检查职责。
+2026-12-15 起上下游翻转，Nexa 是 demisugar 的上游：不再从 `demisugar-doctor` 同步合入本仓；远端 `upstream` 仍指向它（名称沿用历史），
+在 demisugar 的获取方式定下来前不向它推送，`gh` 操作须显式带 `--repo 28257whoami/nexa-doctor`。
 本仓公开，不存放 Nexa 私有产品资料。当前 Go module 和发布配置尚待迁移，
 `agent-doctor` 命令名保留；来源与状态见 [BRAND_TRANSITION.md](BRAND_TRANSITION.md)。
 新仓发布就绪后，消费方再显式切换 release 地址、版本和校验和。
